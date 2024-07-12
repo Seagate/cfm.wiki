@@ -1,4 +1,4 @@
-# Composable Fabric Management (CFM) Software Suite
+# Composable Fabric Manager (CFM) Software Suite
 
 1. [What is CFM?](#what-cfm)
 1. [What is a CMA?](#what-cma)
