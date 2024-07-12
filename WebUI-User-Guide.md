@@ -165,7 +165,7 @@ The user actions currently available on a CMA are:
 ## Resynchronize CXL Host  <a name="resync-cxl-host"></a>
 Currently, if a CXL-Host is power-cycled, the cfm-service has no way to automatically detect this action. A resync button has been provided to give the user manual control to force the service to update itself against the hardware (since it is assumed that the user is aware of the power cycle action).
 
-1. : Click the Refresh button in Basic Information section.
+1. Click the Refresh button in Basic Information section.
 
 [[images/resync-cxl-host-alert.png]]
 
