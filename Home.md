@@ -17,4 +17,4 @@ A Composable Memory Appliance ( CMA ) is a CXL based pooled memory system with u
 ## Trouble Shooting <a name="troubleshooting"></a>
 The common issues and solutions could be found here.
 
-[Trouble Shooting](https://github.com/Seagate/cfm/wiki/troubleshooting)
+[Trouble Shooting](https://github.com/Seagate/cfm/wiki/Trouble-Shooting)
