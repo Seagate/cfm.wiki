@@ -1,14 +1,25 @@
 # Overview
 The Composer and Fabric Manager Web UI (CFM WebUI) is the interactive interface for the CFM service that runs in a web browser. It allows a user to graphically view memory appliance details, allocate memory and map that memory to a CXL host.
 
-There are 2 pages in the web browser:
+There are 4 pages in the web browser:
+* [Dashboard Page](#dashboard-page)
 * [Composable Memory Appliance (CMA) Page](#cma-page)
 * [CXL Host Page](#cxl-host-page)
+* [Help Page](#help-page)
 
 These pages are accessible via the left side bar.
 
+# Dashboard Page <a name="dashboard-page"></a>
+The Dashboard page displays the relationships between different parts(cfm-service, appliances, blades, cxl-hosts) in the system. The user can switch between CFM Ethernet Connections and CFM CXL Connections in dashboard page. The user can also jump to the corresponding detail page (Appliance, Blade, or CXL Host) by clicking on the highlighted ID node.
+
+* [CFM Ethernet Connections](#cfm-ethernet-connections)
+* [CFM CXL Connections](#cfm-cxl-connections)
+
+## CFM Ethernet Connections <a name="cfm-ethernet-connections"></a>
+## CFM CXL Connections <a name="cfm-cxl-connections"></a>
+
 # Composable Memory Appliance (CMA) Page  <a name="cma-page"></a>
-The CMA page displays all appliances, and their associated Blades, running on the connected CFM service.
+The CMA page displays all appliances, and their associated blades, running on the connected CFM service.
 
 The user actions currently available on a CMA are:
 * [Add Appliance](#add-appliance)
