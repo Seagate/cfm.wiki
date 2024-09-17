@@ -187,5 +187,7 @@ Currently, if a CXL-Host is power-cycled, the cfm-service has no way to automati
 
 [[images/resync-cxl-host-success.png]]
 
+# Help Page <a name="help-page"></a>
+The Help page provides the user with useful information and assistance.
 
-
+[[images/help-page.png]]
