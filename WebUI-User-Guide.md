@@ -16,8 +16,10 @@ The Dashboard page displays the relationships between different parts(cfm-servic
 * [CFM CXL Connections](#cfm-cxl-connections)
 
 ## CFM Ethernet Connections <a name="cfm-ethernet-connections"></a>
+[[images/cfm-ethernet-connections-dashboard.png]]
 
 ## CFM CXL Connections <a name="cfm-cxl-connections"></a>
+[[images/cfm-cxl-connections-dashboard.png]]
 
 # Composable Memory Appliance (CMA) Page  <a name="cma-page"></a>
 The CMA page displays all appliances, and their associated blades, running on the connected CFM service.
