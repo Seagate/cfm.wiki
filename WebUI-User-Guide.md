@@ -174,7 +174,7 @@ In the Memory Chunks table of the Memory Region and Management section, if the B
 # CXL Host Page  <a name="cxl-host-page"></a>
 The CXL-Host page displays the details of the CXL-Host devices running on the connected CFM service.
 
-[[images/first-look-cxl-host-page.png]]
+[[images/first-look-Cxl-host-page.png]]
 
 The user actions currently available on a CMA are:
 * [Add CXL Host](#add-cxl-host)
