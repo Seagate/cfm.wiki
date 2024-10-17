@@ -36,12 +36,12 @@ The user actions currently available on a CMA are:
 * [(Un)Assign Blade Memory](#un-assign-blade-memory)
 * [Free Blade Memory](#free-blade-memory)
 
-In the following screen shot, there three memory appliance, 104, appliance1 and appliance2, and appliance2 is associated with two blades, blade2 and blade3. The contents of blade blade2 are displayed. 
+In the following screen shot, there three memory appliances: 104, appliance1 and appliance2. And appliance2 is associated with two blades, blade2 and blade3. The contents of blade blade2 are displayed. 
 
 [[images/first-look-cma-page.png]]
 
 ## Add Appliance  <a name="add-appliance"></a>
-1. Click the (+ Appliance) icon button to the left of the appliance tabs in the Appliances page.
+1. Click the (+ Appliance) icon button on the left of the appliance tabs in the Appliances page.
 
 [[images/add-appliance-input.png]]
 
