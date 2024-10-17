@@ -27,14 +27,16 @@ The CMA page displays all appliances, and their associated blades, running on th
 The user actions currently available on a CMA are:
 * [Add Appliance](#add-appliance)
 * [Delete Appliance](#delete-appliance)
+* [Rename Appliance](#rename-appliance)
 * [Add Blade](#add-blade)
 * [Delete Blade](#delete-blade)
+* [Rename Blade](#rename-blade)
 * [Resync Blade](#resync-blade)
 * [Compose Blade Memory](#compose-blade-memory)
 * [(Un)Assign Blade Memory](#un-assign-blade-memory)
 * [Free Blade Memory](#free-blade-memory)
 
-In the following screen shot, there is one memory appliance, memory-appliance-a581 and it is associated with two blades, blade-3f30 and blade-f47c. The contents of blade blade-f47c are displayed. 
+In the following screen shot, there three memory appliance, 104, appliance1 and appliance2, and appliance2 is associated with two blades, blade2 and blade3. The contents of blade blade2 are displayed. 
 
 [[images/first-look-cma-page.png]]
 
@@ -48,13 +50,24 @@ In the following screen shot, there is one memory appliance, memory-appliance-a5
 [[images/add-appliance-success.png]]
 
 ## Delete Appliance  <a name="delete-appliance"></a>
-1. Click the appliance tab's (X) icon button to delete the CMA.
+1. Click the appliance tab's vertical-dots icon button to display the actions to the CMA, select the Delete action.
 
+[[images/display-appliance-actions-delete.png]]
 [[images/delete-appliance-alert.png]]
 
-2. Click the DELETE button on the Alert popup box, the deleted memory appliance's tab will disappear. 
+2. Select the Delete action and click the DELETE button on the Alert popup box, the deleted memory appliance's tab will disappear. 
 
 [[images/delete-appliance-success.png]]
+
+## Rename Appliance  <a name="rename-appliance"></a>
+1. Click the appliance tab's vertical-dots icon button to display the actions to the CMA, select the Rename action.
+
+[[images/display-appliance-actions-rename.png]]
+[[images/rename-appliance-alert.png]]
+
+2. Select the Rename action and click the RENAME button on the Alert popup box. 
+
+[[images/rename-appliance-success.png]]
 
 ## Add Blade  <a name="add-blade"></a>
 1. Click the (+ Blade) icon button to the left of the associated blade tabs.
@@ -66,17 +79,29 @@ In the following screen shot, there is one memory appliance, memory-appliance-a5
 [[images/add-blade-success.png]]
 
 ## Delete Blade  <a name="delete-blade"></a>
-1. Click the blade tab's (X) icon button to delete the blade.
+1. Click the blade tab's vertical-dots icon button to display the actions to the blade, select the Delete action.
 
+[[images/display-blade-actions-delete.png]]
 [[images/delete-blade-alert.png]]
 
 2. Click the DELETE button on the Alert popup box, the deleted blade's tab will disappear.
 
 [[images/delete-blade-success.png]]
 
+## Rename Blade  <a name="rename-blade"></a>
+1. Click the blade tab's vertical-dots icon button to display the actions to the blade, select the Rename action.
+
+[[images/display-blade-actions-rename.png]]
+[[images/rename-blade-alert.png]]
+
+2. Select the Rename action and click the RENAME button on the Alert popup box. 
+
+[[images/rename-blade-success.png]]
+
 ## Resynchronize Blade  <a name="resync-blade"></a>
 1. Click the Refresh button in Basic Information section.
 
+[[images/display-blade-actions-resync.png]]
 [[images/resync-blade-alert.png]]
 
 2. Click the RESYNC button on the Alert popup box.
@@ -154,10 +179,11 @@ The CXL-Host page displays the details of the CXL-Host devices running on the co
 The user actions currently available on a CMA are:
 * [Add CXL Host](#add-cxl-host)
 * [Delete CXL Host](#delete-cxl-host)
+* [Rename CXL Host](#rename-cxl-host)
 * [Resync CXL Host](#resync-cxl-host)
 
 ## Add CXL Host  <a name="add-cxl-host"></a>
-1. Click the Plus (+) icon at the right side of host tabs.
+1. Click the Plus (+) icon at the left side of host tabs.
 
 [[images/add-cxl-host-input.png]]
 
@@ -168,19 +194,31 @@ The user actions currently available on a CMA are:
 3. Click the Done button on the success popup box and switch to the CXL-Host added page to confirm everything is good.
 
 ## Delete CXL Host  <a name="delete-cxl-host"></a>
-1. Click the host tab's (X) icon button to delete the blade.
+1.  Click the host tab's vertical-dots icon button to display the actions to the CXL Host, select the Delete action.
 
+[[images/display-cxl-host-actions-delete.png]]
 [[images/delete-cxl-host-alert.png]]
 
 2. Click the DELETE button on the Alert popup box, the deleted host's tab will disappear.
 
 [[images/delete-cxl-host-success.png]]
 
+## Rename CXL Host  <a name="rename-cxl-host"></a>
+1. Click the host tab's vertical-dots icon button to display the actions to the CXL Host, select the Rename action.
+
+[[images/display-cxl-host-actions-rename.png]]
+[[images/rename-cxl-host-alert.png]]
+
+2. Select the Rename action and click the RENAME button on the Alert popup box. 
+
+[[images/rename-cxl-host-success.png]]
+
 ## Resynchronize CXL Host  <a name="resync-cxl-host"></a>
 Currently, if a CXL-Host is power-cycled, the cfm-service has no way to automatically detect this action. A resync button has been provided to give the user manual control to force the service to update itself against the hardware (since it is assumed that the user is aware of the power cycle action).
 
 1. Click the Refresh button in Basic Information section.
 
+[[images/display-cxl-host-actions-resync.png]]
 [[images/resync-cxl-host-alert.png]]
 
 2. Click the RESYNC button on the Alert popup box.
