@@ -14,12 +14,23 @@ The Dashboard page displays the relationships between different parts(cfm-servic
 
 * [CFM Ethernet Connections](#cfm-ethernet-connections)
 * [CFM CXL Connections](#cfm-cxl-connections)
+* [Discover New Devices](#discover-new-devices)
 
 ## CFM Ethernet Connections <a name="cfm-ethernet-connections"></a>
 [[images/cfm-ethernet-connections-dashboard.png]]
 
 ## CFM CXL Connections <a name="cfm-cxl-connections"></a>
 [[images/cfm-cxl-connections-dashboard.png]]
+
+## Discover New Devices <a name="discover-new-devices"></a>
+1. Click the ```CLICK TO DISCOVER NEW DEVICES``` button
+2. Select the to be added devices
+
+[[images/discover-new-devices.png]]
+
+3. Click the ```ADD```button
+
+[[images/add-selected-devices.png]]
 
 # Composable Memory Appliance (CMA) Page  <a name="cma-page"></a>
 The CMA page displays all appliances, and their associated blades, running on the connected CFM service.
