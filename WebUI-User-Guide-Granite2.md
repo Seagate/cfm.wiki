@@ -12,11 +12,10 @@ These pages are accessible via the left side bar.
 # Dashboard Page <a name="dashboard-page"></a>
 The Dashboard page features a table that displays device status information. It consists of two rows, each representing a different device type: Appliance and CXL-Host. Each column corresponds to a specific device status, showing the number of devices currently in that state. Users can click on the device type within the table to navigate directly to the detailed Appliances or CXL-Hosts page. Additionally, device discovery can be performed from this page to search for devices within the network and add them to the system.
 
-* [CFM Dashboard Overview](#cfm-dashboard-overview)
-* [Discover New Devices](#discover-new-devices)
-
-## CFM Dashboard Overview <a name="cfm-dashboard-overview"></a>
 [[images/dashboard/cfm-dashboard-overview.png]]
+
+The user actions currently available on dashboard are:
+* [Discover New Devices](#discover-new-devices)
 
 ## Discover New Devices <a name="discover-new-devices"></a>
 1. Click the search icon in corresponding device column
@@ -27,7 +26,9 @@ The Dashboard page features a table that displays device status information. It 
 [[images/dashboard/cfm-dashboard-add-selected-devices.png]]
 
 # Composable Memory Appliance (CMA) Page  <a name="cma-page"></a>
-The CMA page displays all appliances, running on the connected CFM service.
+The CMA page presents a table containing key information for all appliances in the system. Each row includes details such as the ID, memory usage percentage, IP address, port number, and status of the device. Users can click on an appliance's ID to navigate to its detailed page for deeper inspection and management. Additionally, by clicking the expand icon at the end of each row, users can view associated blade memory usage charts, providing a visual breakdown of memory consumption across blades.
+
+[[images/appliance/cfm-appliance-overview.png]]
 
 The user actions currently available on a CMA are:
 * [Add Appliance](#add-appliance)
@@ -35,10 +36,6 @@ The user actions currently available on a CMA are:
 * [Delete Appliance](#delete-appliance)
 * [Resync Appliance](#resync-appliance)
 * [Refresh Appliances Table](#refresh-appliances-table)
-
-The Appliances page presents a table containing key information for all appliances in the system. Each row includes details such as the ID, memory usage percentage, IP address, port number, and status of the device. Users can click on an appliance's ID to navigate to its detailed page for deeper inspection and management. Additionally, by clicking the expand icon at the end of each row, users can view associated blade memory usage charts, providing a visual breakdown of memory consumption across blades.
-
-[[images/appliance/cfm-appliance-overview.png]]
 
 ## Add Appliance  <a name="add-appliance"></a>
 [[images/appliance/cfm-appliance-add-appliance.png]]
@@ -53,7 +50,6 @@ The Appliances page presents a table containing key information for all applianc
 
 ## Delete Appliance  <a name="delete-appliance"></a>
 [[images/appliance/cfm-appliance-delete-appliance.png]]
-[[images/appliance/cfm-appliance-delete-appliance-input.png]]
 [[images/appliance/cfm-appliance-delete-appliance-success.png]]
 
 ## Resync Appliance  <a name="resync-appliance"></a>
@@ -65,29 +61,24 @@ The Appliances page presents a table containing key information for all applianc
 ## Refresh Appliances Table <a name="refresh-appliances"></a>
 [[images/appliance/cfm-appliance-refresh-appliances.png]]
 
-# Composable Memory Appliance (CMA) details Page  <a name="cma-details-page"></a>
+# Composable Memory Appliance (CMA) Details Page  <a name="cma-details-page"></a>
 The CMA details page displays detail information(basic info, memory usage chart, blades table, fans table and power supplies table) for a specific appliance. The user can also navigate to a specific blade details page by clicking the blade ID.
 
-## Navigate to the appliance details page  <a name="navigate-appliance-details"></a>
 Navigate to the appliance details page by clicking the appliance ID.
 [[images/appliance/details/cfm-appliance-details-navigation.png]]
-## Overview of the appliance details page  <a name="overview-appliance-details"></a>
 [[images/appliance/details/cfm-appliance-details-overview.png]]
 
 # Blade details Page  <a name="blade-details-page"></a>
 The Blade details page displays detail information(basic info, memory usage chart, memory chunks table and ports table) for a specific blade.
 
+Navigate to the blade details page by clicking the blade ID.
+[[images/appliance/details/bladeDetails/cfm-blade-details-navigation.png]]
+[[images/appliance/details/bladeDetails/cfm-blade-details-overview.png]]
+
 The user actions currently available on a blade are:
 * [Compose Memory](#compose-memory)
 * [Free Memory](#free-memory)
 * [Assign/Unassign Memory](#assign-unassign-memory)
-
-## Navigate to the blade details page  <a name="navigate-blade-details"></a>
-Navigate to the blade details page by clicking the blade ID.
-[[images/appliance/details/bladeDetails/cfm-blade-details-navigation.png]]
-
-## Overview of the blade details page  <a name="overview-blade-details"></a>
-[[images/appliance/details/bladeDetails/cfm-blade-details-overview.png]]
 
 ## Compose Memory  <a name="compose-memory"></a> 
 [[images/appliance/details/bladeDetails/cfm-blade-details-compose-memory.png]]
@@ -127,8 +118,7 @@ The user actions currently available on a CMA are:
 [[images/host/cfm-host-rename-host.png]]
 [[images/host/cfm-host-rename-host-success.png]]
 
-## Resynchronize CXL Host  <a name="resync-cxl-host"></a>
-Currently, if a CXL-Host is power-cycled, the cfm-service has no way to automatically detect this action. A resync button has been provided to give the user manual control to force the service to update itself against the hardware (since it is assumed that the user is aware of the power cycle action).
+## Resync CXL Host  <a name="resync-cxl-host"></a>
 [[images/host/cfm-host-resync-host.png]]
 [[images/host/cfm-host-resync-host-success.png]]
 
