@@ -122,6 +122,9 @@ The user actions currently available on a CMA are:
 [[images/host/cfm-host-resync-host.png]]
 [[images/host/cfm-host-resync-host-success.png]]
 
+## Refresh CXL Hosts Table <a name="refresh-cxl-hosts"></a>
+[[images/host/cfm-host-refresh-hosts.png]]
+
 # CXL Host Details Page <a name="cxl-host-details-page"></a>
 The CXL Host details page displays detail information(basic info, memoryn table, ports table and memory devices table) for a specific host. The user can also navigate to a specific host details page by clicking the host ID.
 In CXL Host details page, the user can navigate to the connected blade details page by clicking the linkedCMA in Ports table.
