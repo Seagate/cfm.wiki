@@ -28,7 +28,7 @@ The Dashboard page displays the relationships between different parts(cfm-servic
 
 [[images/discover-new-devices.png]]
 
-3. Click the ```ADD``` button
+3. Click the ```ADD```button
 
 [[images/add-selected-devices.png]]
 
