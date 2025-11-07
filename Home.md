@@ -12,8 +12,7 @@ The Composable Fabric Manager ( CFM ) is a software system designed to manage me
 A Composable Memory Appliance ( CMA ) is a CXL based pooled memory system with up to 8TiB of memory. The CMA contains a maximum of 8 memory blade and each blade could be connected to 2 host servers. And each host server could connect to multiple memory blades permitted by the host server’s mechanical and electrical design.  
 
 ## User Guides <a name="guides"></a>
-1. [Granite1 WebUI](https://github.com/Seagate/cfm/wiki/WebUI-User-Guide-Granite1)
-2. [Granite2 WebUI](https://github.com/Seagate/cfm/wiki/WebUI-User-Guide-Granite2)
+[WebUI](https://github.com/Seagate/cfm/wiki/WebUI-User-Guide)
 
 ## Troubleshooting <a name="troubleshooting"></a>
 Solutions to common issues can be found here.
